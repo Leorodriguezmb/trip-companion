@@ -1,0 +1,8 @@
+{
+  "name": "trip-companion",
+  "private": true,
+  "description": "Repo root — holds the Supabase CLI dev dependency. The actual app lives in /app.",
+  "devDependencies": {
+    "supabase": "^2.109.1"
+  }
+}
